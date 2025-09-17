@@ -27,8 +27,9 @@ export default function Tab({ active, setActive, tabs }) {
   };
 
   return (
-    <div className="relative border-b border-gray-200 flex items-center justify-between">
-      <div className="flex space-x-6">
+    <div className="relative border-b border-gray-200 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+  
+      <div className="flex flex-wrap sm:flex-nowrap space-x-4 sm:space-x-6">
         {tabs.map(
           (tab) =>
             visibleTabs[tab.key] && (
@@ -58,7 +59,7 @@ export default function Tab({ active, setActive, tabs }) {
         )}
       </div>
 
-      <div className="relative">
+      <div className="relative mt-2 sm:mt-0 self-end sm:self-auto">
         <button
           onClick={() => setShowSettings((prev) => !prev)}
           className="p-2 rounded-full hover:bg-gray-100"

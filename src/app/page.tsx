@@ -36,18 +36,19 @@ export default function Home() {
     });
 
   return (
-    <main className="min-h-screen flex flex-col items-center justify-start bg-gray-500 p-6">
+    <main className="min-h-screen flex flex-col items-center justify-start bg-gray-500 p-4 sm:p-6">
+   
       <motion.nav
         initial={{ y: -50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6 }}
-        className="w-full bg-white rounded-[10px] shadow-md px-6 py-3 flex items-center justify-between"
+        className="w-full bg-white rounded-[10px] shadow-md px-2 sm:px-6 py-3 flex flex-row items-start sm:items-center justify-between gap-3 sm:gap-0"
       >
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
-          className="text-base font-medium text-gray-700"
+          className="text-sm sm:text-base font-medium text-gray-700"
         >
           Assignment by <span className="font-semibold">Siddhant Vats</span>
         </motion.p>
@@ -57,16 +58,14 @@ export default function Home() {
           download
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="inline-flex items-center px-4 py-2 rounded-lg bg-blue-500 text-white text-sm font-medium shadow hover:bg-blue-600 transition-colors"
+          className="inline-flex items-center px-2 sm:px-4 py-2 rounded-lg bg-blue-500 text-white text-xs sm:text-sm font-medium shadow hover:bg-blue-600 transition-colors"
         >
           <FaDownload className="mr-2" />
           Download CV
         </motion.a>
       </motion.nav>
-      <br></br>
-      <br></br>
 
-      <div className="w-full max-w-xl bg-white rounded-2xl p-4  shadow-lg">
+      <div className="w-full max-w-xl bg-white rounded-2xl p-4 shadow-lg mt-6">
         <SearchBar query={query} setQuery={setQuery} />
 
         <AnimatePresence>
